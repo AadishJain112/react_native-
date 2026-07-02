@@ -1,0 +1,37 @@
+{
+  "name": "studyplannerpro",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@expo/vector-icons": "^15.1.1",
+    "@react-native-async-storage/async-storage": "^3.1.1",
+    "@react-navigation/bottom-tabs": "^7.18.5",
+    "@react-navigation/drawer": "^7.12.4",
+    "@react-navigation/native": "^7.3.5",
+    "@react-navigation/stack": "^7.10.7",
+    "date-fns": "^4.4.0",
+    "expo": "~57.0.1",
+    "expo-font": "^57.0.0",
+    "expo-splash-screen": "^57.0.1",
+    "expo-status-bar": "~57.0.0",
+    "react": "19.2.3",
+    "react-native": "0.86.0",
+    "react-native-gesture-handler": "^3.0.2",
+    "react-native-paper": "^5.15.3",
+    "react-native-reanimated": "^4.5.0",
+    "react-native-safe-area-context": "^5.8.0",
+    "react-native-screens": "^4.25.2",
+    "react-native-vector-icons": "^10.3.0",
+    "uuid": "^14.0.1"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true,
+  "devDependencies": {
+    "babel-preset-expo": "^57.0.1"
+  }
+}

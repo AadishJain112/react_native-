@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Study Planner Pro",
+    "slug": "study-planner-pro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#6C63FF"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6C63FF"
+      },
+      "package": "com.studyplannerpro.app"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.studyplannerpro.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
